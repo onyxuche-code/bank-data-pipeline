@@ -1,0 +1,11 @@
+# Data files are not committed (course-provided data; see data/README.md)
+*.db
+*.sqlite
+*.csv
+data/*
+!data/README.md
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
